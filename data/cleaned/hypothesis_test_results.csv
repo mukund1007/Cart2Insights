@@ -1,0 +1,7 @@
+Hypothesis,Test,Statistic,P_Value,Reject_H0,Key_Insight,Decision
+H1: Late delivery lowers review score,Mann-Whitney U,524640558.0,< 0.0001,True,Avg rating drops from 4.29 (on time) to 2.57 (late),Reject H0 (Significant)
+H2: Satisfaction depends on on-time delivery,Chi-Square Independence,9847.54,< 0.0001,True,Strong association (Cramér's V = 0.321); late orders lose majority satisfaction,Reject H0 (Significant)
+H3: Order value differs by payment method,Kruskal-Wallis H,901.81,< 0.0001,True,Credit card orders have significantly higher median spend than voucher/debit,Reject H0 (Significant)
+H4a: Longer delivery days reduce review score,Spearman Rank Correlation,-0.2351,< 0.0001,True,Negative correlation (rho = -0.235) between transit days and rating,Reject H0 (Significant)
+H4b: Higher freight ratio reduces review score,Spearman Rank Correlation,-0.031,< 0.0001,True,Weak negative correlation (rho = -0.031) between shipping share and rating,Reject H0 (Significant)
+H5: Repeat buyers differ in AOV from one-time buyers,Mann-Whitney U,142150325.0,0.0068,True,Repeat median AOV (R$108.28) vs one-time (R$105.66),Reject H0 (Significant)
